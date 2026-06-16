@@ -1,0 +1,38 @@
+Table products {
+  id int [pk, increment]
+
+  title varchar
+  description text
+
+  price decimal(10,2)
+  stock int
+
+  thumbnail varchar
+
+  created_at datetime
+  updated_at datetime
+}
+
+Table orders {
+  id int [pk, increment]
+
+  customer_name varchar
+  customer_email varchar
+
+  total decimal(10,2)
+
+  status varchar  // pending, paid, cancelled
+
+  created_at datetime
+}
+
+Table order_items {
+  id int [pk, increment]
+
+  order_id int [ref: > orders.id]
+  product_id int [ref: > products.id]
+
+  quantity int
+  unit_price decimal(10,2)
+  subtotal decimal(10,2)
+}
