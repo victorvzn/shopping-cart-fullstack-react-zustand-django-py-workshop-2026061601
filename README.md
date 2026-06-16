@@ -64,12 +64,10 @@
 
 * [ ] 1. Abrimos otra terminal/consola y nos ubicamos en el directorio del proyecto frontend
   ```bash
-  cd movies-app
+  cd shopping-cart-app
   ```
 * [ ] 2. Instalar las dependencias de React
   ```bash
-  cd movies-app
-
   npm install
   ```
 * [ ] 3. Iniciamos el servidor de desarrollo
@@ -84,10 +82,10 @@
 * [Django](https://www.djangoproject.com/)
 * [Django REST Framework](https://www.django-rest-framework.org/)
 * [dbdiagram.io](https://dbdiagram.io/)
-* [ui.shadcn](https://ui.shadcn.com/)
+* [ui.shadcn](https://ui.shadcn.com/docs/installation/vite#scaffold-with-cli)
 
 ### Créditos
-* Docente: Victor Villazón - Febrero 2026
+* Docente: Victor Villazón - Junio 2026
 
 
 ### Comandos adicionales
