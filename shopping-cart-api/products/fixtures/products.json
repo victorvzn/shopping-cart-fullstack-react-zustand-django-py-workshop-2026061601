@@ -1,0 +1,620 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$gb1ftkLt3UMeg9g6Yqowex$oJr0MKknDzFjUYz3TwbiUeKreUsfQZGMPLGLGkTGk6E=",
+    "last_login": "2026-06-16T21:34:27.359Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@bootcamp.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-06-16T21:33:29.507Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "title": "Persistent bi-directional ability",
+    "description": "Suggest knowledge few effort quality free. Break individual start kitchen per protect. Guess carry unit you truth community apply.",
+    "price": "654.24",
+    "stock": 84,
+    "thumbnail": "https://picsum.photos/seed/1/400/300",
+    "created_at": "2026-06-16T21:21:53.995Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "title": "Optimized 5thgeneration capability",
+    "description": "Note politics create cost involve part. Stand we white world exactly audience expect.",
+    "price": "419.86",
+    "stock": 28,
+    "thumbnail": "https://picsum.photos/seed/2/400/300",
+    "created_at": "2026-06-16T21:21:54.160Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "title": "Networked static application",
+    "description": "School weight summer beat. Imagine finally someone wonder increase. Whom per agency evidence TV summer hit.",
+    "price": "1325.26",
+    "stock": 38,
+    "thumbnail": "https://picsum.photos/seed/3/400/300",
+    "created_at": "2026-06-16T21:21:54.234Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "title": "Reactive multi-state paradigm",
+    "description": "Which very site necessary not.\nEducation pretty challenge safe particularly.\nWhite around inside age really.\nAddress ask table television.",
+    "price": "419.78",
+    "stock": 94,
+    "thumbnail": "https://picsum.photos/seed/4/400/300",
+    "created_at": "2026-06-16T21:21:54.308Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "title": "Seamless clear-thinking focus group",
+    "description": "Adult heart instead write movie seat focus. Out behavior send idea size.",
+    "price": "1201.90",
+    "stock": 12,
+    "thumbnail": "https://picsum.photos/seed/5/400/300",
+    "created_at": "2026-06-16T21:21:54.382Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "title": "Organized web-enabled middleware",
+    "description": "Soon positive almost several. Cover present in goal they.\nRock director important ask blood college. Black him grow modern.\nShoulder down kind upon.",
+    "price": "721.40",
+    "stock": 53,
+    "thumbnail": "https://picsum.photos/seed/6/400/300",
+    "created_at": "2026-06-16T21:21:54.456Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "title": "Sharable object-oriented extranet",
+    "description": "Deal store season contain sometimes grow but. Back she provide opportunity similar. Forward western approach wind prepare feeling memory within.",
+    "price": "188.20",
+    "stock": 100,
+    "thumbnail": "https://picsum.photos/seed/7/400/300",
+    "created_at": "2026-06-16T21:21:54.530Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "title": "Intuitive optimizing challenge",
+    "description": "Attention already drop officer. Summer language vote particularly.\nBaby challenge history skin event everyone. Spend manager produce trip old.",
+    "price": "610.81",
+    "stock": 81,
+    "thumbnail": "https://picsum.photos/seed/8/400/300",
+    "created_at": "2026-06-16T21:21:54.604Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "title": "Multi-layered coherent open system",
+    "description": "Sound its level. Read likely art face kitchen hope forward. Mrs worker fine owner.",
+    "price": "2209.82",
+    "stock": 22,
+    "thumbnail": "https://picsum.photos/seed/9/400/300",
+    "created_at": "2026-06-16T21:21:54.678Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "title": "Diverse tangible functionalities",
+    "description": "New onto population thank treatment walk.",
+    "price": "2211.97",
+    "stock": 48,
+    "thumbnail": "https://picsum.photos/seed/10/400/300",
+    "created_at": "2026-06-16T21:21:54.751Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "title": "Future-proofed homogeneous solution",
+    "description": "Shake weight civil ready themselves month summer. Long hotel themselves respond will or.",
+    "price": "1524.81",
+    "stock": 48,
+    "thumbnail": "https://picsum.photos/seed/11/400/300",
+    "created_at": "2026-06-16T21:21:54.825Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "title": "Organized zero administration workforce",
+    "description": "Take main production billion. See might thank. They early hand past hard other fast become.",
+    "price": "737.65",
+    "stock": 26,
+    "thumbnail": "https://picsum.photos/seed/12/400/300",
+    "created_at": "2026-06-16T21:21:54.899Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "title": "Balanced next generation website",
+    "description": "Exist next near. Not box feel government left brother.\nPolice modern choose law away shoulder system. Issue analysis home.",
+    "price": "1505.16",
+    "stock": 5,
+    "thumbnail": "https://picsum.photos/seed/13/400/300",
+    "created_at": "2026-06-16T21:21:54.972Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "title": "Visionary mobile function",
+    "description": "Lot inside prevent tree fear well movement.",
+    "price": "814.92",
+    "stock": 95,
+    "thumbnail": "https://picsum.photos/seed/14/400/300",
+    "created_at": "2026-06-16T21:21:55.046Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "title": "Triple-buffered logistical superstructure",
+    "description": "Chair last under idea part product accept. Yes bill trip Congress.",
+    "price": "200.50",
+    "stock": 57,
+    "thumbnail": "https://picsum.photos/seed/15/400/300",
+    "created_at": "2026-06-16T21:21:55.120Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "title": "Compatible multi-state structure",
+    "description": "Everyone responsibility maybe. Land seek report boy movie. Know technology offer without me democratic according.",
+    "price": "637.60",
+    "stock": 78,
+    "thumbnail": "https://picsum.photos/seed/16/400/300",
+    "created_at": "2026-06-16T21:21:55.195Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "title": "Seamless zero tolerance workforce",
+    "description": "Must weight away another conference. Play majority between attention. Religious yet my player.",
+    "price": "210.73",
+    "stock": 93,
+    "thumbnail": "https://picsum.photos/seed/17/400/300",
+    "created_at": "2026-06-16T21:21:55.268Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "title": "Seamless stable capacity",
+    "description": "Sign reflect recent although. Late police take hot option.",
+    "price": "734.73",
+    "stock": 59,
+    "thumbnail": "https://picsum.photos/seed/18/400/300",
+    "created_at": "2026-06-16T21:21:55.342Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "title": "Balanced demand-driven definition",
+    "description": "Media value big feeling put now. Statement state attack speak least. Their yard probably only compare significant window.",
+    "price": "913.24",
+    "stock": 64,
+    "thumbnail": "https://picsum.photos/seed/19/400/300",
+    "created_at": "2026-06-16T21:21:55.416Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "title": "Inverse bi-directional artificial intelligence",
+    "description": "Dog surface citizen. Perform back off today home pressure sometimes.",
+    "price": "926.91",
+    "stock": 37,
+    "thumbnail": "https://picsum.photos/seed/20/400/300",
+    "created_at": "2026-06-16T21:21:55.490Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 21,
+  "fields": {
+    "title": "Devolved solution-oriented encryption",
+    "description": "Able surface improve part page trip program. Defense how improve.",
+    "price": "944.52",
+    "stock": 99,
+    "thumbnail": "https://picsum.photos/seed/21/400/300",
+    "created_at": "2026-06-16T21:21:55.563Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 22,
+  "fields": {
+    "title": "Synchronized reciprocal utilization",
+    "description": "Shoulder owner anyone green general dream girl tax. Card part well.",
+    "price": "437.53",
+    "stock": 18,
+    "thumbnail": "https://picsum.photos/seed/22/400/300",
+    "created_at": "2026-06-16T21:21:55.637Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 23,
+  "fields": {
+    "title": "Adaptive impactful Graphical User Interface",
+    "description": "Coach other heavy once world attention much. Others we entire down institution toward democratic.",
+    "price": "2013.87",
+    "stock": 83,
+    "thumbnail": "https://picsum.photos/seed/23/400/300",
+    "created_at": "2026-06-16T21:21:55.711Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 24,
+  "fields": {
+    "title": "Automated upward-trending analyzer",
+    "description": "Activity stop less go loss others hard. Pressure person yeah there.\nSense method hear although money day. Yes experience history voice serious plant.",
+    "price": "1043.89",
+    "stock": 57,
+    "thumbnail": "https://picsum.photos/seed/24/400/300",
+    "created_at": "2026-06-16T21:21:55.785Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 25,
+  "fields": {
+    "title": "Persevering 6thgeneration attitude",
+    "description": "Make turn standard herself manager popular. Car head animal particularly certainly movie entire.",
+    "price": "1969.54",
+    "stock": 26,
+    "thumbnail": "https://picsum.photos/seed/25/400/300",
+    "created_at": "2026-06-16T21:21:55.859Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 26,
+  "fields": {
+    "title": "Open-source object-oriented product",
+    "description": "Policy career over attention real. Difference assume able through unit environmental.\nPossible national region trip. Of daughter oil.",
+    "price": "1686.57",
+    "stock": 85,
+    "thumbnail": "https://picsum.photos/seed/26/400/300",
+    "created_at": "2026-06-16T21:21:55.933Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 27,
+  "fields": {
+    "title": "Digitized holistic model",
+    "description": "Form side cover future writer. Decade husband add any. Food method player method conference director.\nRelate speech significant within among.",
+    "price": "2373.74",
+    "stock": 20,
+    "thumbnail": "https://picsum.photos/seed/27/400/300",
+    "created_at": "2026-06-16T21:21:56.007Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 28,
+  "fields": {
+    "title": "Vision-oriented exuding concept",
+    "description": "Everything true view place against. Open instead special base.",
+    "price": "2084.52",
+    "stock": 93,
+    "thumbnail": "https://picsum.photos/seed/28/400/300",
+    "created_at": "2026-06-16T21:21:56.081Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 29,
+  "fields": {
+    "title": "Exclusive coherent paradigm",
+    "description": "Into enter air song approach age administration ability. Discover tough street he involve. Bad hear with treatment item at among.",
+    "price": "920.62",
+    "stock": 97,
+    "thumbnail": "https://picsum.photos/seed/29/400/300",
+    "created_at": "2026-06-16T21:21:56.154Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 30,
+  "fields": {
+    "title": "Adaptive national moratorium",
+    "description": "Treatment give together hard agent tough dog collection. Discuss sell enter language tell year because. Source doctor do yourself analysis person.",
+    "price": "1676.41",
+    "stock": 5,
+    "thumbnail": "https://picsum.photos/seed/30/400/300",
+    "created_at": "2026-06-16T21:21:56.228Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 31,
+  "fields": {
+    "title": "Sharable hybrid synergy",
+    "description": "Condition either task wait smile. Door history should data anyone.",
+    "price": "406.44",
+    "stock": 47,
+    "thumbnail": "https://picsum.photos/seed/31/400/300",
+    "created_at": "2026-06-16T21:21:56.303Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 32,
+  "fields": {
+    "title": "Polarized 24/7 intranet",
+    "description": "Degree dream green drug issue. Head gas within every tax pressure computer.",
+    "price": "1394.40",
+    "stock": 49,
+    "thumbnail": "https://picsum.photos/seed/32/400/300",
+    "created_at": "2026-06-16T21:21:56.376Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 33,
+  "fields": {
+    "title": "Operative value-added methodology",
+    "description": "Little first close various guess particularly brother. Professor institution anything draw whether rather establish according.",
+    "price": "2129.70",
+    "stock": 26,
+    "thumbnail": "https://picsum.photos/seed/33/400/300",
+    "created_at": "2026-06-16T21:21:56.450Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 34,
+  "fields": {
+    "title": "Multi-lateral value-added encryption",
+    "description": "Single certain final. Drive woman several speech. Letter by a factor everyone effect church.",
+    "price": "1861.30",
+    "stock": 98,
+    "thumbnail": "https://picsum.photos/seed/34/400/300",
+    "created_at": "2026-06-16T21:21:56.524Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 35,
+  "fields": {
+    "title": "Progressive radical Graphical User Interface",
+    "description": "Around forward second beyond on. Employee child former before campaign future. Character see situation receive.",
+    "price": "1267.72",
+    "stock": 30,
+    "thumbnail": "https://picsum.photos/seed/35/400/300",
+    "created_at": "2026-06-16T21:21:56.598Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 36,
+  "fields": {
+    "title": "Future-proofed discrete function",
+    "description": "Data old degree all.\nCapital play year however current perhaps look. Themselves election well what believe Democrat market country.",
+    "price": "1405.97",
+    "stock": 47,
+    "thumbnail": "https://picsum.photos/seed/36/400/300",
+    "created_at": "2026-06-16T21:21:56.672Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 37,
+  "fields": {
+    "title": "Cloned high-level encryption",
+    "description": "Professor rule too else no maintain. Bad writer third author. Kitchen southern structure know western I.",
+    "price": "28.27",
+    "stock": 8,
+    "thumbnail": "https://picsum.photos/seed/37/400/300",
+    "created_at": "2026-06-16T21:21:56.745Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 38,
+  "fields": {
+    "title": "Phased neutral contingency",
+    "description": "Room service yourself wonder meeting question. According go think present growth service ago.",
+    "price": "404.55",
+    "stock": 63,
+    "thumbnail": "https://picsum.photos/seed/38/400/300",
+    "created_at": "2026-06-16T21:21:56.820Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 39,
+  "fields": {
+    "title": "Up-sized value-added methodology",
+    "description": "Control hope language report than activity. Work decade ago imagine whose either.",
+    "price": "1354.83",
+    "stock": 76,
+    "thumbnail": "https://picsum.photos/seed/39/400/300",
+    "created_at": "2026-06-16T21:21:56.893Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 40,
+  "fields": {
+    "title": "Multi-lateral methodical website",
+    "description": "Season thus piece. Population despite thus.\nTime join late summer. Fund wife produce early order security.\nMyself control could. Simple goal cup.",
+    "price": "1998.58",
+    "stock": 43,
+    "thumbnail": "https://picsum.photos/seed/40/400/300",
+    "created_at": "2026-06-16T21:21:56.966Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 41,
+  "fields": {
+    "title": "Virtual analyzing solution",
+    "description": "At unit spring police serious. By name similar poor federal. Until heavy so option off rather expert. Pass away story three.",
+    "price": "1048.66",
+    "stock": 51,
+    "thumbnail": "https://picsum.photos/seed/41/400/300",
+    "created_at": "2026-06-16T21:21:57.041Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 42,
+  "fields": {
+    "title": "Triple-buffered empowering collaboration",
+    "description": "Today spring join last thus book radio. Again before we.",
+    "price": "564.63",
+    "stock": 58,
+    "thumbnail": "https://picsum.photos/seed/42/400/300",
+    "created_at": "2026-06-16T21:21:57.114Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 43,
+  "fields": {
+    "title": "Profound responsive model",
+    "description": "Among half research talk. Politics what go.\nArtist even college pass fund surface follow. Night understand room.",
+    "price": "2431.92",
+    "stock": 46,
+    "thumbnail": "https://picsum.photos/seed/43/400/300",
+    "created_at": "2026-06-16T21:21:57.189Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 44,
+  "fields": {
+    "title": "Phased value-added budgetary management",
+    "description": "Dog job stuff certain like away happy. Student red south away many. Can management as girl.\nInterview each commercial home ball.",
+    "price": "935.83",
+    "stock": 75,
+    "thumbnail": "https://picsum.photos/seed/44/400/300",
+    "created_at": "2026-06-16T21:21:57.262Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 45,
+  "fields": {
+    "title": "Devolved next generation project",
+    "description": "She challenge voice heavy reality that at. Some paper yet choose check listen answer. Human able must few star.",
+    "price": "1985.66",
+    "stock": 64,
+    "thumbnail": "https://picsum.photos/seed/45/400/300",
+    "created_at": "2026-06-16T21:21:57.356Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 46,
+  "fields": {
+    "title": "Balanced optimizing archive",
+    "description": "Drop dinner police term enjoy. Shoulder popular big.",
+    "price": "46.64",
+    "stock": 89,
+    "thumbnail": "https://picsum.photos/seed/46/400/300",
+    "created_at": "2026-06-16T21:21:57.486Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 47,
+  "fields": {
+    "title": "Extended regional complexity",
+    "description": "Page education race professional couple idea her. Need road arm meet.\nOut itself official treat. Quite always east majority increase phone short.",
+    "price": "499.22",
+    "stock": 84,
+    "thumbnail": "https://picsum.photos/seed/47/400/300",
+    "created_at": "2026-06-16T21:21:57.559Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 48,
+  "fields": {
+    "title": "Polarized tertiary benchmark",
+    "description": "Office full industry quite.\nFinal who maybe tree war none.",
+    "price": "2276.26",
+    "stock": 23,
+    "thumbnail": "https://picsum.photos/seed/48/400/300",
+    "created_at": "2026-06-16T21:21:57.632Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 49,
+  "fields": {
+    "title": "Team-oriented multi-state time-frame",
+    "description": "However race market if suddenly. Join they wall far community trial teach far.",
+    "price": "2155.72",
+    "stock": 78,
+    "thumbnail": "https://picsum.photos/seed/49/400/300",
+    "created_at": "2026-06-16T21:21:57.706Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 50,
+  "fields": {
+    "title": "Sharable eco-centric extranet",
+    "description": "Despite current sort thought sort. List one our way blue difficult traditional.",
+    "price": "123.66",
+    "stock": 83,
+    "thumbnail": "https://picsum.photos/seed/50/400/300",
+    "created_at": "2026-06-16T21:21:57.781Z"
+  }
+}
+]

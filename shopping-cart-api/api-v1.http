@@ -1,0 +1,100 @@
+### Listar productos
+GET http://127.0.0.1:8000/api/v1/products/
+Content-Type: application/json
+
+
+### Obtener producto por ID
+GET http://127.0.0.1:8000/api/v1/products/1/
+Content-Type: application/json
+
+
+### Crear producto
+POST http://127.0.0.1:8000/api/v1/products/
+Content-Type: application/json
+
+{
+  "title": "iPhone 16",
+  "description": "Apple smartphone premium",
+  "price": "999.00",
+  "stock": 10,
+  "thumbnail": "https://picsum.photos/400/300"
+}
+
+
+### Actualizar producto (PUT)
+PUT http://127.0.0.1:8000/api/v1/products/1/
+Content-Type: application/json
+
+{
+  "title": "iPhone 16 Pro",
+  "description": "Updated version",
+  "price": "1099.00",
+  "stock": 8,
+  "thumbnail": "https://picsum.photos/400/300"
+}
+
+
+### Eliminar producto
+DELETE http://127.0.0.1:8000/api/v1/products/1/
+
+
+### Listar órdenes
+GET http://127.0.0.1:8000/api/v1/orders/
+Content-Type: application/json
+
+
+### Obtener orden por ID
+GET http://127.0.0.1:8000/api/v1/orders/1/
+Content-Type: application/json
+
+
+### Crear orden (con items + validación de stock)
+POST http://127.0.0.1:8000/api/v1/orders/
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "customer_name": "VictorX Villazon",
+  "customer_email": "victorx@email.com",
+  "items": [
+    {
+      "product_id": 1,
+      "quantity": 2
+    },
+    {
+      "product_id": 2,
+      "quantity": 1
+    }
+  ]
+}
+
+
+### Listar items de órdenes
+GET http://127.0.0.1:8000/api/v1/order-items/
+Content-Type: application/json
+
+
+### Obtener item por ID
+GET http://127.0.0.1:8000/api/v1/order-items/1/
+Content-Type: application/json
+
+
+
+### Checkout carrito
+POST http://127.0.0.1:8000/api/v1/checkout/
+Content-Type: application/json
+
+{
+  "customer_name": "Victor Villazon",
+  "customer_email": "victor@email.com",
+  "items": [
+    {
+      "product_id": 1,
+      "quantity": 2
+    },
+    {
+      "product_id": 2,
+      "quantity": 1
+    }
+  ]
+}

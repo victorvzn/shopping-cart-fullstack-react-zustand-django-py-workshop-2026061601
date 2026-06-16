@@ -1,0 +1,24 @@
+[
+  {
+    "model": "orders.orderitem",
+    "pk": 1,
+    "fields": {
+      "order": 1,
+      "product": 1,
+      "quantity": 2,
+      "unit_price": "999.00",
+      "subtotal": "1998.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 2,
+    "fields": {
+      "order": 2,
+      "product": 2,
+      "quantity": 1,
+      "unit_price": "899.00",
+      "subtotal": "899.00"
+    }
+  }
+]

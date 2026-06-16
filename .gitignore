@@ -1,0 +1,43 @@
+# Bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entorno virtual
+venv/
+.env/
+.envrc
+
+# Archivos de configuración locales
+*.env
+*.local
+*.sqlite3
+
+# Archivos de logs y cachés
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.db-journal
+
+# Django
+media/
+staticfiles/
+static/
+*.sqlite3
+db.sqlite3
+
+# Archivos de migraciones compiladas
+*/migrations/__pycache__/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+
+# Archivos de pruebas
+.coverage
+htmlcov/
+pytest_cache/
