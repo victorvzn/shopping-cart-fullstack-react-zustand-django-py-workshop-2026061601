@@ -36,16 +36,17 @@
   pip install -r requirements.txt
   ```
 
-* [ ] Ahora generemos la primera migracion que incluye el modelo **Película**
+* [ ] Ahora generemos la primera migracion que incluye el modelo **Products** y **Orders**
   ```bash
   python manage.py makemigrations
 
   python manage.py migrate
   ```
 
-* [ ] Ahora cargamos los datos de prueba para el modelo Película y el modelo auth.users con un usuario de prueba
+* [ ] Ahora cargamos los datos de prueba para el modelo Products y el modelo auth.users con un usuario de prueba
   ```bash
   python manage.py loaddata products.json
+  python manage.py loaddata orders.json
   ```
 * [ ] Ahora podemos iniciar el servidor de desarrollo
   ```bash
